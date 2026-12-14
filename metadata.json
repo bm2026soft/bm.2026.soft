@@ -1,0 +1,6 @@
+{
+  "name": "تاجر برو",
+  "description": "نظام محاسبة وإدارة مبيعات ومخزون ومراسلات ذكية بدون إنترنت للمتاجر والصيدليات والمكتبات والمدارس",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
